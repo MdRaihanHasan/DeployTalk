@@ -1,0 +1,54 @@
+import type { Metadata } from "next";
+import {
+	SelfHostedScreenRecordingPage,
+	selfHostedScreenRecordingContent,
+} from "@/components/pages/seo/SelfHostedScreenRecordingPage";
+import { createFAQSchema } from "@/utils/web-schema";
+import { APP_NAME } from "@/lib/brand";
+
+export const metadata: Metadata = {
+	title:
+		`Self-Hosted Screen Recording — Own Your Data, No Vendor Lock-In | ${APP_NAME}`,
+	description:
+		`${APP_NAME} lets you self-host screen recordings on your own S3-compatible storage. Connect AWS S3, Cloudflare R2, or MinIO — recordings go directly to your infrastructure. Open source, MIT-licensed, free to use.`,
+	alternates: {
+		canonical: "https://cap.so/self-hosted-screen-recording",
+	},
+	openGraph: {
+		title:
+			`Self-Hosted Screen Recording — Own Your Data, No Vendor Lock-In | ${APP_NAME}`,
+		description:
+			`${APP_NAME} lets you self-host screen recordings on your own S3-compatible storage. Connect AWS S3, Cloudflare R2, or MinIO — recordings go directly to your infrastructure. Open source and free.`,
+		url: "https://cap.so/self-hosted-screen-recording",
+		siteName: APP_NAME,
+		images: [
+			{
+				url: "https://cap.so/og.png",
+				width: 1200,
+				height: 630,
+				alt: `${APP_NAME}: Self-Hosted Screen Recording`,
+			},
+		],
+		locale: "en_US",
+		type: "website",
+	},
+	twitter: {
+		card: "summary_large_image",
+		title:
+			`Self-Hosted Screen Recording — Own Your Data, No Vendor Lock-In | ${APP_NAME}`,
+		description:
+			`${APP_NAME} lets you self-host screen recordings on your own S3-compatible storage. AWS S3, Cloudflare R2, MinIO — your infrastructure, instant shareable links.`,
+		images: ["https://cap.so/og.png"],
+	},
+};
+
+export default function Page() {
+	return (
+		<>
+			<script type="application/ld+json">
+				{JSON.stringify(createFAQSchema(selfHostedScreenRecordingContent.faqs))}
+			</script>
+			<SelfHostedScreenRecordingPage />
+		</>
+	);
+}
