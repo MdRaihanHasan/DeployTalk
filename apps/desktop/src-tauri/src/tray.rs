@@ -394,7 +394,7 @@ fn build_tray_menu(app: &AppHandle, cache: &PreviousItemsCache) -> tauri::Result
                 &MenuItem::with_id(
                     app,
                     "version",
-                    format!("Cap v{}", env!("CARGO_PKG_VERSION")),
+                    format!("DeployTalk v{}", env!("CARGO_PKG_VERSION")),
                     false,
                     None::<&str>,
                 )?,
@@ -517,7 +517,7 @@ fn build_tray_menu(app: &AppHandle, cache: &PreviousItemsCache) -> tauri::Result
     menu.append(&MenuItem::with_id(
         app,
         "version",
-        format!("Cap v{}", env!("CARGO_PKG_VERSION")),
+        format!("DeployTalk v{}", env!("CARGO_PKG_VERSION")),
         false,
         None::<&str>,
     )?)?;

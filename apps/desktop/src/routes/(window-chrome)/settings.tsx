@@ -408,7 +408,7 @@ export default function Settings(props: RouteSectionProps) {
 
 			if (!update) {
 				await dialog.message(
-					"You're already using the latest version of Cap.",
+					"You're already using the latest version of DeployTalk.",
 					{
 						title: "No Update Available",
 						kind: "info",
@@ -418,8 +418,8 @@ export default function Settings(props: RouteSectionProps) {
 			}
 
 			const shouldUpdate = await dialog.confirm(
-				`Version ${update.version} of Cap is available, would you like to install it?`,
-				{ title: "Update Cap", okLabel: "Update", cancelLabel: "Ignore" },
+				`Version ${update.version} of DeployTalk is available, would you like to install it?`,
+				{ title: "Update DeployTalk", okLabel: "Update", cancelLabel: "Ignore" },
 			);
 
 			if (shouldUpdate) navigate("/update");

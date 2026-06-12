@@ -808,18 +808,20 @@ impl CapWindowId {
 
     pub fn title(&self) -> String {
         match self {
-            Self::Settings => "Cap Settings".to_string(),
-            Self::WindowCaptureOccluder { .. } => "Cap Window Capture Occluder".to_string(),
-            Self::CaptureArea => "Cap Capture Area".to_string(),
-            Self::RecordingControls => "Cap Recording Controls".to_string(),
-            Self::Editor { .. } => "Cap Editor".to_string(),
-            Self::ScreenshotEditor { .. } => "Cap Screenshot Editor".to_string(),
-            Self::ModeSelect => "Cap Mode Selection".to_string(),
-            Self::Onboarding => "Welcome to Cap".to_string(),
-            Self::Camera => "Cap Camera".to_string(),
-            Self::RecordingsOverlay => "Cap Recordings Overlay".to_string(),
-            Self::TargetSelectOverlay { .. } => "Cap Target Select".to_string(),
-            _ => "Cap".to_string(),
+            Self::Settings => "DeployTalk Settings".to_string(),
+            Self::WindowCaptureOccluder { .. } => {
+                "DeployTalk Window Capture Occluder".to_string()
+            }
+            Self::CaptureArea => "DeployTalk Capture Area".to_string(),
+            Self::RecordingControls => "DeployTalk Recording Controls".to_string(),
+            Self::Editor { .. } => "DeployTalk Editor".to_string(),
+            Self::ScreenshotEditor { .. } => "DeployTalk Screenshot Editor".to_string(),
+            Self::ModeSelect => "DeployTalk Mode Selection".to_string(),
+            Self::Onboarding => "Welcome to DeployTalk".to_string(),
+            Self::Camera => "DeployTalk Camera".to_string(),
+            Self::RecordingsOverlay => "DeployTalk Recordings Overlay".to_string(),
+            Self::TargetSelectOverlay { .. } => "DeployTalk Target Select".to_string(),
+            _ => "DeployTalk".to_string(),
         }
     }
 

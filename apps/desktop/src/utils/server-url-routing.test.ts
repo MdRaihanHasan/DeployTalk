@@ -5,7 +5,7 @@ import {
 } from "./server-url-routing";
 
 describe("server-url-routing", () => {
-	it("keeps production Cap Cloud on the hybrid desktop session", () => {
+	it("keeps production DeployTalk Cloud on the hybrid desktop session", () => {
 		expect(
 			shouldUseLocalServerSessionForUrl(
 				"https://cap.so",
@@ -15,7 +15,7 @@ describe("server-url-routing", () => {
 		).toBe(false);
 	});
 
-	it("treats equivalent Cap Cloud origins as the same production auth path", () => {
+	it("treats equivalent DeployTalk Cloud origins as the same production auth path", () => {
 		expect(
 			shouldUseLocalServerSessionForUrl(
 				"https://cap.so/",
@@ -45,7 +45,7 @@ describe("server-url-routing", () => {
 		).toBe(true);
 	});
 
-	it("does not rewrite Cap Cloud API requests for the default origin", () => {
+	it("does not rewrite DeployTalk Cloud API requests for the default origin", () => {
 		const path = "https://cap.so/api/desktop/user/profile";
 
 		expect(
@@ -53,7 +53,7 @@ describe("server-url-routing", () => {
 		).toBe(path);
 	});
 
-	it("does not rewrite Cap Cloud API requests for equivalent origins", () => {
+	it("does not rewrite DeployTalk Cloud API requests for equivalent origins", () => {
 		const path = "https://cap.so/api/desktop/user/profile";
 
 		expect(

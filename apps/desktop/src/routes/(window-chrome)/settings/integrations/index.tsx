@@ -73,7 +73,7 @@ export default function AppsTab() {
 		{
 			name: "Google Drive",
 			description:
-				"Connect Google Drive for new shareable link uploads. Cap stores new videos in a private Cap folder in your Drive and continues serving them through Cap after normal access checks.",
+				"Connect Google Drive for new shareable link uploads. DeployTalk stores new videos in a private DeployTalk folder in your Drive and continues serving them through DeployTalk after normal access checks.",
 			icon: GoogleDriveIcon,
 			url: "/settings/integrations/google-drive-config",
 			pro: true,
@@ -106,7 +106,7 @@ export default function AppsTab() {
 			<SettingsPageContent>
 				<Section
 					title="Integrations"
-					description="Configure integrations to extend Cap's functionality and connect with third-party services."
+					description="Configure integrations to extend DeployTalk's functionality and connect with third-party services."
 				>
 					<div class="space-y-3">
 						<For each={apps}>

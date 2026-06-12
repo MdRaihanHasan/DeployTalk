@@ -11,20 +11,20 @@ import {
 describe("general-settings", () => {
 	it("normalizes transcription hints from text input", () => {
 		expect(
-			parseTranscriptionHints(" Cap \n\nTypeScript\nCap\nGitHub\n"),
-		).toEqual(["Cap", "TypeScript", "GitHub"]);
+			parseTranscriptionHints(" DeployTalk \n\nTypeScript\nDeployTalk\nGitHub\n"),
+		).toEqual(["DeployTalk", "TypeScript", "GitHub"]);
 	});
 
 	it("formats transcription hints for the textarea", () => {
-		expect(formatTranscriptionHints(["Cap", "TypeScript", "Cap"])).toBe(
-			"Cap\nTypeScript",
+		expect(formatTranscriptionHints(["DeployTalk", "TypeScript", "DeployTalk"])).toBe(
+			"DeployTalk\nTypeScript",
 		);
 	});
 
 	it("normalizes transcription hints from a list", () => {
 		expect(
-			normalizeTranscriptionHints([" Cap ", "", "TypeScript", "Cap", "GitHub"]),
-		).toEqual(["Cap", "TypeScript", "GitHub"]);
+			normalizeTranscriptionHints([" DeployTalk ", "", "TypeScript", "DeployTalk", "GitHub"]),
+		).toEqual(["DeployTalk", "TypeScript", "GitHub"]);
 	});
 
 	it("defaults transcription hints when missing", () => {

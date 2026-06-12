@@ -92,15 +92,15 @@ impl MainWindowRecordingStartBehaviour {
 }
 
 const DEFAULT_EXCLUDED_WINDOW_TITLES: &[&str] = &[
-    "Cap",
-    "Cap Settings",
-    "Cap Recording Controls",
-    "Cap Camera",
-    "Cap Target Select",
-    "Cap Window Capture Occluder",
-    "Cap Capture Area",
-    "Cap Mode Selection",
-    "Cap Recordings Overlay",
+    "DeployTalk",
+    "DeployTalk Settings",
+    "DeployTalk Recording Controls",
+    "DeployTalk Camera",
+    "DeployTalk Target Select",
+    "DeployTalk Window Capture Occluder",
+    "DeployTalk Capture Area",
+    "DeployTalk Mode Selection",
+    "DeployTalk Recordings Overlay",
 ];
 
 pub fn default_excluded_windows() -> Vec<WindowExclusion> {
